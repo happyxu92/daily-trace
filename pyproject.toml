@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dailytrace"
+version = "0.1.0"
+description = "Activity tracking and daily summary tool"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+dailytrace = "dailytrace.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
